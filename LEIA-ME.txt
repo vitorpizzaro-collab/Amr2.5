@@ -1,0 +1,22 @@
+
+INSTRUÇÕES
+
+1. Coloque suas fotos nesta pasta com os nomes:
+
+foto1.jpg
+foto2.jpg
+foto3.jpg
+foto4.jpg
+
+2. Coloque as músicas com os nomes:
+
+alianca.mp3
+exagerado.mp3
+perfect.mp3
+photograph.mp3
+
+3. Depois envie a pasta inteira para:
+https://netlify.app/drop
+
+4. O Netlify vai gerar um link do site.
+Envie esse link para sua namorada abrir ❤️
